@@ -102,6 +102,6 @@ The dashboard uses live weather data retrieved from a Weather API and organized 
 
 ## 👨‍💻 Author
 
-**Kakedu Hareesh**
+**Bingi Balaji**
 
-Data Science | Power BI | AI & ML Enthusiast
+Data Science | python Developer |Data Analyst | Power BI | AI & ML Enthusiast
